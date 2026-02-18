@@ -1,0 +1,5 @@
+BootStrap :- 
+
+Installation :- npm i bootstrap@5.3.8
+
+BootStrap command :- bootstrap/dist/css/bootstrap.min.css;
